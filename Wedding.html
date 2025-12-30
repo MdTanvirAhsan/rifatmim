@@ -1,0 +1,338 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation - Rifat & Mim</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Playfair+Display:wght@400;600;700;900&display=swap" rel="stylesheet">
+<script defer src="/static/js/bundle.js"></script></head>
+<body>
+    <!-- Background Music -->
+    <audio id="background-music" loop>
+        <source src="https://www.youtube.com/watch?v=ScNNfyq3d_w" type="audio/mpeg">
+    </audio>
+
+    <!-- Falling Petals -->
+    <div class="petals-container" id="petals-container"></div>
+
+    <!-- Controls -->
+    <div class="controls">
+        <button id="music-btn" class="control-btn" title="Toggle Music">
+            <svg id="music-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+            </svg>
+        </button>
+        <button id="language-btn" class="control-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+            <span id="lang-text">বাংলা</span>
+        </button>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="ornamental-pattern"></div>
+        <div class="hero-content">
+            <svg class="heart-icon" width="64" height="64" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+            <p class="hero-subtitle" data-en="Together with their families" data-bn="আমাদের পরিবারের সাথে একসাথে">Together with our families</p>
+            <h1 class="couple-names">
+                <span id="bride-name">Md Tanvir Ahsan</span>
+                <span class="ampersand">&</span>
+                <span id="groom-name">Mir Sadia Afrin Chowdhury Mim</span>
+            </h1>
+            <div class="wedding-date">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <span id="wedding-date-text">Friday, February 06, 2026</span>
+            </div>
+            
+            <!-- Countdown Timer -->
+            <div class="countdown-timer">
+                <div class="countdown-item">
+                    <div class="countdown-value" id="days">0</div>
+                    <div class="countdown-label" data-en="Days" data-bn="দিন">Days</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-value" id="hours">0</div>
+                    <div class="countdown-label" data-en="Hours" data-bn="ঘণ্টা">Hours</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-value" id="minutes">0</div>
+                    <div class="countdown-label" data-en="Minutes" data-bn="মিনিট">Minutes</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-value" id="seconds">0</div>
+                    <div class="countdown-label" data-en="Seconds" data-bn="সেকেন্ড">Seconds</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bride & Groom Profiles -->
+    <section class="profiles-section">
+        <div class="container">
+            <div class="profiles-grid">
+                <div class="profile-card">
+                    <div class="profile-image-wrapper">
+                        <img src="https://drive.google.com/file/d/1q4OIZgr-NVAGXlOT6C3lopOcdEMdL5tj/view?usp=sharing" alt="Bride">
+                        <div class="profile-badge" data-en="The Bride" data-bn="কন্যা">The Bride</div>
+                    </div>
+                    <h3 class="profile-name" id="bride-profile-name">Mir Sadia Afrin Chowdhury Mim</h3>
+                    <p class="profile-bio" data-en="A spirited soul with dreams in her eyes and love in her heart. Daughter of Mr. & Mrs. Rahman." data-bn="স্বপ্ন ভরা চোখ এবং ভালোবাসায় পূর্ণ হৃদয়ের অধিকারী। জনাব ও জনাবা রহমানের কন্যা।">A spirited soul with dreams in her eyes and love in her heart. Daughter of Mr. & Mrs. Rahman.</p>
+                </div>
+                <div class="profile-card">
+                    <div class="profile-image-wrapper">
+                        <img src="https://drive.google.com/file/d/1cewe6FPfrRcStIN-J2pBdZxbU2DWaIy3/view?usp=sharing" alt="Groom">
+                        <div class="profile-badge" data-en="The Groom" data-bn="বর">The Groom</div>
+                    </div>
+                    <h3 class="profile-name" id="groom-profile-name">Md Tanvir Ahsan Rifat</h3>
+                    <p class="profile-bio" data-en="A kind-hearted dreamer with passion for life. Son of Mr. & Mrs. Ahmed." data-bn="জীবনের প্রতি আগ্রহী একজন সদয় হৃদয়ের মানুষ। জনাব ও জনাবা আহমেদের পুত্র।">A kind-hearted dreamer with passion for life. Son of Mr. & Mrs. Ahmed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Love Story -->
+    <section class="love-story-section">
+        <div class="container-small">
+            <div class="section-header">
+                <svg class="section-icon" width="48" height="48" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+                </svg>
+                <h2 data-en="Our Love Story" data-bn="আমাদের প্রেমের গল্প">Our Love Story</h2>
+            </div>
+            <div class="story-timeline">
+                <div class="story-chapter">
+                    <div class="chapter-content">
+                        <div class="chapter-header">
+                            <h3 data-en="First Meeting" data-bn="প্রথম দেখা">First Meeting</h3>
+                            <span class="chapter-date" data-en="Spring 2020" data-bn="বসন্ত ২০২০">Spring 2020</span>
+                        </div>
+                        <p data-en="Our paths crossed at a friend's gathering, where a simple conversation turned into hours of connection. Little did we know, it was the beginning of forever." data-bn="একটি বন্ধুর অনুষ্ঠানে আমাদের পথ মিলিত হয়েছিল, যেখানে একটি সাধারণ কথোপকথন ঘন্টার পর ঘন্টা সংযোগে পরিণত হয়েছিল। আমরা জানতাম না, এটি ছিল চিরকালের শুরু।">Our paths crossed at a friend's gathering, where a simple conversation turned into hours of connection. Little did we know, it was the beginning of forever.</p>
+                    </div>
+                </div>
+                <div class="story-chapter">
+                    <div class="chapter-content">
+                        <div class="chapter-header">
+                            <h3 data-en="Growing Together" data-bn="একসাথে বেড়ে ওঠা">Growing Together</h3>
+                            <span class="chapter-date" data-en="2017-2025" data-bn="২০১৭-২০২৫">2021-2023</span>
+                        </div>
+                        <p data-en="Through shared dreams and endless conversations, we discovered a love that grew stronger with each passing day." data-bn="ভাগ করা স্বপ্ন এবং অন্তহীন কথোপকথনের মাধ্যমে, আমরা এমন একটি ভালোবাসা আবিষ্কার করেছি যা প্রতিটি দিন পার হওয়ার সাথে সাথে আরও শক্তিশালী হয়েছে।">Through shared dreams and endless conversations, we discovered a love that grew stronger with each passing day.</p>
+                    </div>
+                </div>
+                <div class="story-chapter">
+                    <div class="chapter-content">
+                        <div class="chapter-header">
+                            <h3 data-en="The Proposal" data-bn="প্রস্তাব">The Proposal</h3>
+                            <span class="chapter-date" data-en="Winter 2025" data-bn="শীত ২০২৫">Winter 2025</span>
+                        </div>
+                        <p data-en="Under the starlit sky, a heartfelt question was asked, and with tears of joy, the answer was yes. Our forever begins now." data-bn="তারায় ভরা আকাশের নিচে, একটি হৃদয়স্পর্শী প্রশ্ন করা হয়েছিল, এবং আনন্দের অশ্রু দিয়ে, উত্তর ছিল হ্যাঁ। আমাদের চিরকাল এখন শুরু হয়।">Under the starlit sky, a heartfelt question was asked, and with tears of joy, the answer was yes. Our forever begins now.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Event Schedule -->
+    <section class="events-section">
+        <div class="container">
+            <div class="section-header">
+                <svg class="section-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                    <line x1="16" y1="2" x2="16" y2="6"></line>
+                    <line x1="8" y1="2" x2="8" y2="6"></line>
+                    <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+                <h2 data-en="Event Schedule" data-bn="অনুষ্ঠান সূচি">Event Schedule</h2>
+            </div>
+            <div class="events-grid">
+                <div class="event-card">
+                    <div class="event-number">1</div>
+                    <h3 data-en="Holud Ceremony" data-bn="হলুদ অনুষ্ঠান">Holud Ceremony</h3>
+                    <p class="event-date">December 13, 2025</p>
+                    <p class="event-time">5:00 PM</p>
+                    <p class="event-description" data-en="A traditional blessing ceremony where elders bless the couple for their journey ahead." data-bn="একটি ঐতিহ্যবাহী আশীর্বাদ অনুষ্ঠান যেখানে বড়রা দম্পতিকে তাদের আগামীর যাত্রার জন্য আশীর্বাদ করেন।">A traditional blessing ceremony where elders bless the couple for their journey ahead.</p>
+                    <div class="event-location">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <span data-en="Bride's Residence" data-bn="কন্যার বাসভবন">Bride's Residence</span>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-number">2</div>
+                    <h3 data-en="Gaye Holud" data-bn="গায়ে হলুদ">Gaye Holud</h3>
+                    <p class="event-date">December 14, 2025</p>
+                    <p class="event-time">4:00 PM</p>
+                    <p class="event-description" data-en="The vibrant turmeric ceremony filled with songs, dance, and joyous celebration." data-bn="গান, নাচ এবং আনন্দময় উদযাপনে পূর্ণ প্রাণবন্ত হলুদ অনুষ্ঠান।">The vibrant turmeric ceremony filled with songs, dance, and joyous celebration.</p>
+                    <div class="event-location">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <span data-en="Shahid Palace Convention Centre" data-bn="শহীদ প্যালেস কনভেনশন সেন্টার">Shahid Palace Convention Centre</span>
+                    </div>
+                </div>
+                <div class="event-card">
+                    <div class="event-number">3</div>
+                    <h3 data-en="Wedding Ceremony" data-bn="বিবাহ অনুষ্ঠান">Wedding Ceremony</h3>
+                    <p class="event-date">December 15, 2025</p>
+                    <p class="event-time">6:00 PM</p>
+                    <p class="event-description" data-en="The sacred union ceremony where two souls become one in the presence of loved ones." data-bn="পবিত্র মিলন অনুষ্ঠান যেখানে প্রিয়জনদের উপস্থিতিতে দুটি আত্মা এক হয়ে যায়।">The sacred union ceremony where two souls become one in the presence of loved ones.</p>
+                    <div class="event-location">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <span data-en="Shahid Palace Convention Centre" data-bn="শহীদ প্যালেস কনভেনশন সেন্টার">Shahid Palace Convention Centre</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 data-en="Our Moments" data-bn="আমাদের মুহূর্ত">Our Moments</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&h=800&fit=crop" alt="Pre-wedding photo 1"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=600&h=800&fit=crop" alt="Pre-wedding photo 2"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=600&h=800&fit=crop" alt="Pre-wedding photo 3"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?w=600&h=800&fit=crop" alt="Pre-wedding photo 4"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1594552072238-6d37c2b251a5?w=600&h=800&fit=crop" alt="Pre-wedding photo 5"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=600&h=800&fit=crop" alt="Pre-wedding photo 6"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Venue Map -->
+    <section class="venue-section">
+        <div class="container">
+            <div class="section-header">
+                <svg class="section-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <h2 data-en="Venue Location" data-bn="অনুষ্ঠানস্থল">Venue Location</h2>
+                <h3 data-en="Shahid Palace Convention Centre" data-bn="শহীদ প্যালেস কনভেনশন সেন্টার">Grand Palace Convention Hall</h3>
+                <p data-en="Shahid Abul Kasem Road, Chuadanga, Bangladesh" data-bn="শহীদ আবুল কাসেম সড়ক, চুয়াডাঙ্গা, বাংলাদেশ">123 Gulshan Avenue, Dhaka 1212, Bangladesh</p>
+            </div>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3654.8902851388643!2d88.84638387478877!3d23.644099892850075!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39fecde793fa2133%3A0x575033c152f40f22!2sHOTEL%20SHAHID%20PALACE!5e0!3m2!1sen!2sbd!4v1767111531227!5m2!1sen!2sbd" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Details -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="section-header">
+                <svg class="section-icon" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <h2 data-en="Contact Us" data-bn="যোগাযোগ করুন">Contact Us</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <h3 data-en="Bride's Family" data-bn="কন্যা পরিবার">Bride's Family</h3>
+                    <div class="contact-info">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        <a href="tel:+8801712345678">+880 1712-345678</a>
+                    </div>
+                    <div class="contact-info">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        <a href="mailto:bride.family@example.com">bride.family@example.com</a>
+                    </div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <h3 data-en="Groom's Family" data-bn="বর পরিবার">Groom's Family</h3>
+                    <div class="contact-info">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                        </svg>
+                        <a href="tel:+8801812345678">+880 1812-345678</a>
+                    </div>
+                    <div class="contact-info">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                            <polyline points="22,6 12,13 2,6"></polyline>
+                        </svg>
+                        <a href="mailto:groom.family@example.com">groom.family@example.com</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-section">
+        <div class="container">
+            <svg class="footer-icon" width="40" height="40" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+            </svg>
+            <p class="footer-title" data-en="Share the Joy" data-bn="আনন্দ ভাগ করুন">Share the Joy</p>
+            <div class="social-buttons">
+                <button class="social-btn" onclick="shareOnFacebook()">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                    </svg>
+                </button>
+                <button class="social-btn" onclick="shareOnTwitter()">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"></path>
+                        <polyline points="16 6 12 2 8 6"></polyline>
+                        <line x1="12" y1="2" x2="12" y2="15"></line>
+                    </svg>
+                </button>
+                <button class="social-btn" onclick="shareOnWhatsApp()">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                    </svg>
+                </button>
+            </div>
+            <div class="footer-divider"></div>
+            <p class="footer-names" id="footer-names">Md Tanvir Ahsan Rifat & Mir Sadia Afrin Chowdhury Mim</p>
+            <p class="footer-date" id="footer-date">February 06, 2026</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
